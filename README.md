@@ -131,5 +131,3 @@ Most traffic after the initial beacon was TLS-encrypted, so the exact payload de
 
 ---
 
-*Report published as part of SOC threat hunting and network forensics practice.*  
-*Training capture credit: Malware-Traffic-Analysis.net*
